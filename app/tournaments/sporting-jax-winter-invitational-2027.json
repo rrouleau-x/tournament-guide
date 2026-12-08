@@ -45,11 +45,86 @@
  "scheduleExpected": "Verified 2026-12-08: Jan 23-24, 2027, competitive U8-U14, Jacksonville / St Johns County FL. Brackets ARE published (GotSport event 59152, 153 teams accepted; Male U9 has 15 teams including both Savannah United 17/18B Premier and 17/18B Blue). Game schedule and standings still read \"coming soon\" on sportingjaxacademy.com/WinterInvitational, and specific fields are not yet assigned. Application deadline January 10, 2027. U8-U10 fee $800 + $20 GotSport fee. Stay-to-play over 90 miles.",
  "hotels": {
   "stayToPlay": true,
-  "official": [],
+  "official": [
+   {
+    "name": "Hampton Inn & Suites Jacksonville South/Bartram Park",
+    "chain": "Hampton Inn",
+    "rate": "",
+    "drive": "4.6 mi",
+    "bestValue": true,
+    "amenities": [
+     "Closest to play area",
+     "Free breakfast"
+    ]
+   },
+   {
+    "name": "Residence Inn by Marriott Jacksonville South/Bartram",
+    "chain": "Residence Inn",
+    "rate": "",
+    "drive": "4.6 mi",
+    "bestValue": false,
+    "amenities": [
+     "Suites with kitchen"
+    ]
+   },
+   {
+    "name": "Tru by Hilton Jacksonville South Mandarin",
+    "chain": "Tru by Hilton",
+    "rate": "",
+    "drive": "7.8 mi",
+    "bestValue": false,
+    "amenities": [
+     "Breakfast included"
+    ]
+   },
+   {
+    "name": "Comfort Suites Baymeadows near Butler Blvd",
+    "chain": "Comfort Suites",
+    "rate": "",
+    "drive": "9.6 mi",
+    "bestValue": false,
+    "amenities": [
+     "Suites"
+    ]
+   },
+   {
+    "name": "Embassy Suites by Hilton Jacksonville Baymeadows",
+    "chain": "Embassy Suites",
+    "rate": "",
+    "drive": "9.7 mi",
+    "bestValue": false,
+    "amenities": [
+     "Two-room suites",
+     "Cooked-to-order breakfast"
+    ]
+   },
+   {
+    "name": "Hilton Garden Inn Jacksonville Orange Park",
+    "chain": "Hilton Garden Inn",
+    "rate": "",
+    "drive": "10.5 mi",
+    "bestValue": false,
+    "amenities": [
+     "Restaurant on site"
+    ]
+   },
+   {
+    "name": "Hampton Inn & Suites Jacksonville Deerwood Park",
+    "chain": "Hampton Inn",
+    "rate": "$165/night Queen/Queen",
+    "drive": "13.0 mi",
+    "bestValue": false,
+    "amenities": [
+     "Free breakfast",
+     "Outdoor pool",
+     "Free parking"
+    ]
+   }
+  ],
   "nonOfficial": [],
   "portal": "https://system.gotsport.com/stores/94W343796",
   "updatedAt": "2026-12-08",
-  "source": "Official event page — stay-to-play for teams travelling 90+ miles"
+  "source": "Sporting Jax stay-to-play store: 33 approved hotels, rates quoted for Jan 22-24, 2027 (Friday and Saturday nights). Two-bed queen/queen rooms across the block run roughly $129-$225 per night; confirm the room type on the portal. Cancellations must be made 7 days before check-in; within 7 days a $25 penalty applies, and within 72 hours one night's rate plus taxes. Team blocks hold rooms on a card until the rooming-list deadline."
  },
  "weather": {
   "summary": "",
@@ -116,6 +191,14 @@
   "bracketContact": ""
  },
  "updates": [
+  {
+   "title": "Hotel block is live — 33 approved hotels",
+   "description": "Book through the tournament store: https://system.gotsport.com/stores/94W343796 (33 approved hotels, rates quoted for Jan 22-24, 2027 — Friday and Saturday nights). Nearest block hotels are about 4.6 mi from the play area: Hampton Inn & Suites Jacksonville South/Bartram Park and Residence Inn Jacksonville South/Bartram. Ask for a queen/queen room. Cancel 7+ days before check-in to avoid the $25 fee; inside 72 hours you also lose one night's rate."
+  },
+  {
+   "title": "Field and hotel map published",
+   "description": "Sporting Jax posted a live map of the possible play locations and the approved hotels: https://www.google.com/maps/d/viewer?mid=1s89ZdZZqcRRhu91Qje872zlLp3rpWLY — it lists Aberdeen Park, Chuck Rogers Park, Clay County Regional Sports Complex, Durbin Crossing Park, Earl Johnson Park, Indian Trails Sports Complex, Losco Regional Park, Oakleaf Village Athletic Center and Veterans Park. Your specific field still arrives with the schedule."
+  },
   {
    "title": "Brackets are live — Savannah United accepted",
    "description": "Male U9 has 15 teams. Savannah United 17/18B Premier and 17/18B Blue are both on the accepted list. 153 teams accepted across the event (GotSport 59152)."
