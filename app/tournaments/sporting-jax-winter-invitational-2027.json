@@ -139,11 +139,23 @@
   "keyRules": [
    {
     "label": "Game length",
-    "value": "25-minute halves, 5-minute half-time (U9/U10)"
+    "value": "25-minute halves, 5-minute half-time (U8-U10)"
    },
    {
     "label": "Format",
-    "value": "7v7 · max roster 12 · up to 3 guest players"
+    "value": "7v7 &middot; max roster 12 &middot; max 3 guest players"
+   },
+   {
+    "label": "Points",
+    "value": "3 for a win, 1 for a tie, 0 for a loss"
+   },
+   {
+    "label": "Mercy rule",
+    "value": "Ends at an 8-goal differential — immediately if it happens after half-time, otherwise at half-time"
+   },
+   {
+    "label": "Forfeits",
+    "value": "Not ready within 5 minutes = forfeit scored 4-0 (15 minutes allowed for semi-finals and finals). Be there 30 minutes early"
    },
    {
     "label": "Heading",
@@ -151,44 +163,57 @@
    },
    {
     "label": "Offside",
-    "value": "One referee for U9/U10, obvious offside only; no build-out lines"
+    "value": "U9/U10: one referee, obvious offsides only; no build-out lines at any age"
    },
    {
     "label": "Substitutions",
-    "value": "Unlimited, at referee's discretion"
-   },
-   {
-    "label": "Mercy rule",
-    "value": "Match ends at 8-goal differential"
+    "value": "Unlimited, at the referee's discretion"
    },
    {
     "label": "Water breaks",
-    "value": "Mandatory at mid-half when 85°F is expected"
+    "value": "Mandatory at mid-half when the temperature is expected to reach 85°F (FYSA 402.4)"
    },
    {
-    "label": "Forfeits",
-    "value": "Not ready in 5 min = 4-0; be there 30 min early"
-   },
-   {
-    "label": "Championship tie",
-    "value": "Straight to penalty kicks"
+    "label": "Concussion",
+    "value": "Referee must remove any player suspected of a head injury for the rest of that match — no return without a doctor's clearance (Florida statute)"
    },
    {
     "label": "Weather",
-    "value": "Stopped after half-time = final score; no guaranteed refunds"
+    "value": "Stopped after half-time = final at that score. Stopped before half-time = 30-minute clock, then suspended at that score. No guaranteed refunds"
+   },
+   {
+    "label": "Championship tie",
+    "value": "Straight to penalty kicks. A final stopped while tied = co-champions"
+   },
+   {
+    "label": "Housing",
+    "value": "Teams must book through the official housing agent (Traveling Teams); refusing may mean disqualification"
+   },
+   {
+    "label": "Protests",
+    "value": "None entertained — the Tournament Director's decision is final"
+   },
+   {
+    "label": "Cameras",
+    "value": "Any recording must be set up on the spectator side, never the player/coach side"
+   },
+   {
+    "label": "Permission to travel",
+    "value": "Teams from outside Florida need permission to travel from their state association — including Georgia sides"
    }
   ],
   "tiebreakers": [
    "Head-to-head result",
    "Net goal differential, max 4 per game",
    "Most goals scored, max 6 per game",
-   "Fewest goals allowed",
+   "Least goals allowed, no maximum",
    "Most shutouts",
    "Penalty kicks per FIFA"
   ],
   "tiebreakersPending": false,
   "directorContact": "",
-  "bracketContact": ""
+  "bracketContact": "",
+  "note": "2027 rules are FINAL and published — verified 2026-12-08 against the official rules document."
  },
  "updates": [
   {
@@ -214,6 +239,14 @@
   {
    "title": "Stay-to-play confirmed",
    "description": "Teams travelling more than 90 miles must book through the tournament hotel blocks (GotSport store 94W343796)."
+  },
+  {
+   "title": "2027 rules are final and published",
+   "description": "The host posted its FINAL 2027 rules. Confirmed for U9: 25-minute halves, 7v7 with a 12-player roster and 3 guest players, 8-goal mercy rule, no heading U12 and under, 3 points for a win, straight to penalties in a tied final, and no protests. A final stopped while tied is declared co-champions."
+  },
+  {
+   "title": "Housing rule: the two pages disagree",
+   "description": "The club page says stay-to-play applies to teams travelling more than 90 miles. The rules document says the official housing agent applies over 80 miles — and that ANY team refusing to use it may be disqualified. Treat 80 as the real threshold until the host confirms."
   }
  ],
  "contacts": {
