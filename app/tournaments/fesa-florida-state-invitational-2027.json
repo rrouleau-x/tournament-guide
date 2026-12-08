@@ -1,200 +1,229 @@
 {
-  "sport": "soccer",
-  "sportConfig": {
-    "teamLabel": "Team",
-    "fieldLabel": "Field",
-    "matchLabel": "Game",
-    "uniformLabel": "Uniform",
-    "cleatsLabel": "Cleats"
+ "sport": "soccer",
+ "sportConfig": {
+  "teamLabel": "Team",
+  "fieldLabel": "Field",
+  "matchLabel": "Game",
+  "uniformLabel": "Uniform",
+  "cleatsLabel": "Cleats"
+ },
+ "tournament": {
+  "name": "Florida State Invitational (OPTIONAL)",
+  "shortName": "Florida State Invitational",
+  "organizer": "Sporting Club Tallahassee",
+  "dates": {
+   "start": "2027-04-03",
+   "end": "2027-04-04"
   },
-  "tournament": {
-    "name": "FESA Florida State Invitational (OPTIONAL)",
-    "shortName": "FESA Invitational",
-    "organizer": "Florida Elite Soccer Academy",
-    "dates": {
-      "start": "2027-04-03",
-      "end": "2027-04-04"
-    },
-    "build": "v1"
-  },
-  "team": {
-    "name": "Savannah United 17/18B Travel",
-    "shortName": "SU 17/18B",
-    "colors": [
-      "#0055A4",
-      "#ffffff"
-    ],
-    "logo": ""
-  },
-  "venue": {
-    "name": "Venue TBD — Tallahassee, FL",
-    "address": "Tallahassee, FL (venue not yet announced)",
-    "assigned": false,
-    "city": "Tallahassee, FL",
-    "coordinates": null,
-    "complexes": []
-  },
-  "games": [],
-  "scheduleStatus": "pending",
-  "scheduleExpected": "Checked 2026-11-13: no published 2027 page found for this optional Tallahassee event. Attendance is interest-dependent per the club calendar. Details pending.",
-  "hotels": {
-    "stayToPlay": false,
-    "official": [],
-    "nonOfficial": [],
-    "portal": "",
-    "updatedAt": "",
-    "source": ""
-  },
-  "weather": {
-    "summary": "",
-    "details": "",
-    "days": [],
-    "forecastLink": "",
-    "source": "",
-    "updatedAt": ""
-  },
-  "rules": {
-    "keyRules": [],
-    "tiebreakers": [],
-    "tiebreakersPending": true,
-    "directorContact": "",
-    "bracketContact": ""
-  },
-  "updates": [],
-  "contacts": {
-    "manager": {
-      "name": "Rich Rouleau",
-      "role": "Parent Team Manager",
-      "phone": "",
-      "email": "rrouleau@mac.com"
-    },
-    "coach": {
-      "name": "Keith Gunn",
-      "role": "Head Coach",
-      "phone": "",
-      "email": "k.gunn@savannahunited.com"
-    },
-    "teamManagers": [],
-    "premierStaff": [
-      {
-        "name": "Carson Gray",
-        "role": "Coach",
-        "phone": "912-856-9442",
-        "email": "carsonzgray@gmail.com"
-      },
-      {
-        "name": "Mitchell Heath",
-        "role": "Coach",
-        "phone": "",
-        "email": "m.heath@savannahunited.com"
-      }
-    ],
-    "emergency": "911",
-    "coaches": [
-      {
-        "name": "Keith Gunn",
-        "role": "Head Coach",
-        "phone": "",
-        "email": "k.gunn@savannahunited.com"
-      },
-      {
-        "name": "Carson Gray",
-        "role": "Coach",
-        "phone": "912-856-9442",
-        "email": "carsonzgray@gmail.com"
-      },
-      {
-        "name": "Mitchell Heath",
-        "role": "Coach",
-        "phone": "",
-        "email": "m.heath@savannahunited.com"
-      }
-    ],
-    "tournamentDirector": {}
-  },
-  "venueRules": {},
-  "checklist": {
-    "player": [
-      "Both uniform kits",
-      "Cleats",
-      "Shin guards",
-      "Water bottle",
-      "Extra socks",
-      "Warm-up gear",
-      "Dry clothes",
-      "Recovery shoes",
-      "Medications"
-    ],
-    "weather": [
-      "Water (plenty)",
-      "Electrolytes",
-      "Sunscreen SPF 50+",
-      "Cooling towel",
-      "Hat or visor",
-      "Bug spray",
-      "Rain shell",
-      "Plastic bags for wet gear"
-    ],
-    "parent": [
-      "Folding chairs",
-      "Shade/canopy",
-      "Umbrella",
-      "Cooler",
-      "Snacks",
-      "Portable charger",
-      "Wipes",
-      "Sibling activities"
-    ],
-    "emergency": [
-      "First-aid kit",
-      "Ice packs",
-      "Insurance info",
-      "Emergency contacts"
-    ]
-  },
-  "nearby": {},
-  "offline": {
-    "pdfGuideUrl": "",
-    "icsUrl": "",
-    "lastCached": ""
-  },
-  "teams": [
-    {
-      "slug": "u9-premier",
-      "name": "Savannah United 17/18B Premier",
-      "shortName": "SU 17/18B Premier",
-      "label": "U9 Premier",
-      "ageGroup": "09U",
-      "gender": "Boys",
-      "format": "7v7"
-    },
-    {
-      "slug": "u9-blue",
-      "name": "Savannah United 17/18B Blue",
-      "shortName": "SU 17/18B Blue",
-      "label": "U9 Blue",
-      "ageGroup": "09U",
-      "gender": "Boys",
-      "format": "7v7"
-    },
-    {
-      "slug": "u10-premier",
-      "name": "Savannah United 16/17B Premier",
-      "shortName": "SU 16/17B Premier",
-      "label": "U10 Premier",
-      "ageGroup": "10U",
-      "gender": "Boys",
-      "format": "7v7"
-    },
-    {
-      "slug": "u10-blue",
-      "name": "Savannah United 16/17B Blue",
-      "shortName": "SU 16/17B Blue",
-      "label": "U10 Blue",
-      "ageGroup": "10U",
-      "gender": "Boys",
-      "format": "7v7"
-    }
+  "build": "v1",
+  "updatesUpdated": "2026-12-08",
+  "entryFee": {
+   "note": "9U-10U $675 + $20 GotSport fee ($695 total)",
+   "u9": "$695"
+  }
+ },
+ "team": {
+  "name": "Savannah United 17/18B Travel",
+  "shortName": "SU 17/18B",
+  "colors": [
+   "#0055A4",
+   "#ffffff"
   ],
-  "defaultTeam": "u9-premier"
+  "logo": ""
+ },
+ "venue": {
+  "name": "FSU Main Campus Fields (7v7)",
+  "address": "1001 St Augustine St, Tallahassee, FL 32306 — 7v7 fields. 9v9 and 11v11 play at FSU Rec Sportsplex, 3950 Tyson Rd, Tallahassee FL 32310",
+  "assigned": true,
+  "city": "Tallahassee, FL",
+  "mapsUrl": "https://www.google.com/maps/search/?api=1&query=1001+St+Augustine+St+Tallahassee+FL+32306",
+  "coordinates": null,
+  "complexes": []
+ },
+ "games": [],
+ "scheduleStatus": "pending",
+ "scheduleExpected": "Verified 2026-12-08: April 3-4, 2027 at Florida State University, Tallahassee. Hosted by Sporting Club Tallahassee with Visit Tallahassee, sanctioned by FYSA. 9U-10U plays 7v7, max roster 12, three games guaranteed (two Saturday, one Sunday) with championships Sunday afternoon. Registration is open. Schedule not yet published.",
+ "hotels": {
+  "stayToPlay": false,
+  "official": [],
+  "nonOfficial": [],
+  "portal": "",
+  "updatedAt": "",
+  "source": ""
+ },
+ "weather": {
+  "summary": "",
+  "details": "",
+  "days": [],
+  "forecastLink": "",
+  "source": "",
+  "updatedAt": ""
+ },
+ "rules": {
+  "keyRules": [],
+  "tiebreakers": [],
+  "tiebreakersPending": true,
+  "directorContact": "",
+  "bracketContact": "",
+  "fullLink": "",
+  "note": "The host currently links the 2026 rules PDF; the 2027 edition is not posted yet. Re-check before the event."
+ },
+ "updates": [
+  {
+   "title": "Name note",
+   "description": "Your club calendar lists this as the \"FESA Florida State Invitational\". FESA is not the host — the event is run by Sporting Club Tallahassee, so the guide now uses the official name."
+  },
+  {
+   "title": "Organizer corrected — this is Tallahassee's tournament",
+   "description": "The Florida State Invitational is hosted by Sporting Club Tallahassee (tallahasseesoccer.com/tournaments) with Visit Tallahassee, FYSA-sanctioned. Earlier guides listed Florida Elite Soccer Academy, which is wrong."
+  },
+  {
+   "title": "Fee and format confirmed",
+   "description": "9U-10U: 7v7, maximum roster 12, $675 plus a $20 GotSport fee. Three games guaranteed — two Saturday, one Sunday, with championship matches Sunday afternoon."
+  },
+  {
+   "title": "Venue announced",
+   "description": "7v7 games are at FSU Main Campus Fields, 1001 St Augustine St, Tallahassee FL 32306. 9v9 and 11v11 play at FSU Rec Sportsplex, 3950 Tyson Rd."
+  },
+  {
+   "title": "Registration open, schedule pending",
+   "description": "Registration is live through GotSport. Schedule and brackets are not published yet."
+  }
+ ],
+ "contacts": {
+  "manager": {
+   "name": "Rich Rouleau",
+   "role": "Parent Team Manager",
+   "phone": "",
+   "email": "rrouleau@mac.com"
+  },
+  "coach": {
+   "name": "Keith Gunn",
+   "role": "Head Coach",
+   "phone": "",
+   "email": "k.gunn@savannahunited.com"
+  },
+  "teamManagers": [],
+  "premierStaff": [
+   {
+    "name": "Carson Gray",
+    "role": "Coach",
+    "phone": "912-856-9442",
+    "email": "carsonzgray@gmail.com"
+   },
+   {
+    "name": "Mitchell Heath",
+    "role": "Coach",
+    "phone": "",
+    "email": "m.heath@savannahunited.com"
+   }
+  ],
+  "emergency": "911",
+  "coaches": [
+   {
+    "name": "Keith Gunn",
+    "role": "Head Coach",
+    "phone": "",
+    "email": "k.gunn@savannahunited.com"
+   },
+   {
+    "name": "Carson Gray",
+    "role": "Coach",
+    "phone": "912-856-9442",
+    "email": "carsonzgray@gmail.com"
+   },
+   {
+    "name": "Mitchell Heath",
+    "role": "Coach",
+    "phone": "",
+    "email": "m.heath@savannahunited.com"
+   }
+  ],
+  "tournamentDirector": {}
+ },
+ "venueRules": {},
+ "checklist": {
+  "player": [
+   "Both uniform kits",
+   "Cleats",
+   "Shin guards",
+   "Water bottle",
+   "Extra socks",
+   "Warm-up gear",
+   "Dry clothes",
+   "Recovery shoes",
+   "Medications"
+  ],
+  "weather": [
+   "Water (plenty)",
+   "Electrolytes",
+   "Sunscreen SPF 50+",
+   "Cooling towel",
+   "Hat or visor",
+   "Bug spray",
+   "Rain shell",
+   "Plastic bags for wet gear"
+  ],
+  "parent": [
+   "Folding chairs",
+   "Shade/canopy",
+   "Umbrella",
+   "Cooler",
+   "Snacks",
+   "Portable charger",
+   "Wipes",
+   "Sibling activities"
+  ],
+  "emergency": [
+   "First-aid kit",
+   "Ice packs",
+   "Insurance info",
+   "Emergency contacts"
+  ]
+ },
+ "nearby": {},
+ "offline": {
+  "pdfGuideUrl": "",
+  "icsUrl": "",
+  "lastCached": ""
+ },
+ "teams": [
+  {
+   "slug": "u9-premier",
+   "name": "Savannah United 17/18B Premier",
+   "shortName": "SU 17/18B Premier",
+   "label": "U9 Premier",
+   "ageGroup": "09U",
+   "gender": "Boys",
+   "format": "7v7"
+  },
+  {
+   "slug": "u9-blue",
+   "name": "Savannah United 17/18B Blue",
+   "shortName": "SU 17/18B Blue",
+   "label": "U9 Blue",
+   "ageGroup": "09U",
+   "gender": "Boys",
+   "format": "7v7"
+  },
+  {
+   "slug": "u10-premier",
+   "name": "Savannah United 16/17B Premier",
+   "shortName": "SU 16/17B Premier",
+   "label": "U10 Premier",
+   "ageGroup": "10U",
+   "gender": "Boys",
+   "format": "7v7"
+  },
+  {
+   "slug": "u10-blue",
+   "name": "Savannah United 16/17B Blue",
+   "shortName": "SU 16/17B Blue",
+   "label": "U10 Blue",
+   "ageGroup": "10U",
+   "gender": "Boys",
+   "format": "7v7"
+  }
+ ],
+ "defaultTeam": "u9-premier"
 }

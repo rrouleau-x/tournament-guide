@@ -1,201 +1,207 @@
 {
-  "sport": "soccer",
-  "sportConfig": {
-    "teamLabel": "Team",
-    "fieldLabel": "Field",
-    "matchLabel": "Game",
-    "uniformLabel": "Uniform",
-    "cleatsLabel": "Cleats"
+ "sport": "soccer",
+ "sportConfig": {
+  "teamLabel": "Team",
+  "fieldLabel": "Field",
+  "matchLabel": "Game",
+  "uniformLabel": "Uniform",
+  "cleatsLabel": "Cleats"
+ },
+ "tournament": {
+  "name": "1 Day Festival — United Soccer Alliance & JFC",
+  "shortName": "Jekyll Festival",
+  "organizer": "United Soccer Alliance / Jacksonville FC",
+  "dates": {
+   "start": "2027-01-30",
+   "end": "2027-01-30"
   },
-  "tournament": {
-    "name": "1 Day Festival — United Soccer Alliance & JFC",
-    "shortName": "Jekyll Festival",
-    "organizer": "United Soccer Alliance / Jacksonville FC",
-    "dates": {
-      "start": "2027-01-30",
-      "end": "2027-01-30"
-    },
-    "build": "v1"
-  },
-  "team": {
-    "name": "Savannah United 17/18B Travel",
-    "shortName": "SU 17/18B",
-    "colors": [
-      "#0055A4",
-      "#ffffff"
-    ],
-    "logo": ""
-  },
-  "venue": {
-    "name": "Venue TBD — Jekyll Island, GA",
-    "address": "Jekyll Island, GA (venue not yet announced)",
-    "assigned": false,
-    "city": "Jekyll Island, GA",
-    "coordinates": null,
-    "complexes": []
-  },
-  "games": [],
-  "scheduleStatus": "pending",
-  "scheduleExpected": "Checked 2026-11-13: United Soccer Alliance publishes a 'Jekyll Island Classic' for Oct 10-11 2026, not this January date; no 2027 Jan 30 festival page found. Details pending.",
-  "hotels": {
-    "stayToPlay": false,
-    "official": [],
-    "nonOfficial": [],
-    "portal": "",
-    "updatedAt": "",
-    "source": ""
-  },
-  "weather": {
-    "summary": "",
-    "details": "",
-    "days": [],
-    "forecastLink": "",
-    "source": "",
-    "updatedAt": ""
-  },
-  "rules": {
-    "keyRules": [],
-    "tiebreakers": [],
-    "tiebreakersPending": true,
-    "directorContact": "",
-    "bracketContact": ""
-  },
-  "updates": [],
-  "contacts": {
-    "manager": {
-      "name": "Rich Rouleau",
-      "role": "Parent Team Manager",
-      "phone": "",
-      "email": "rrouleau@mac.com"
-    },
-    "coach": {
-      "name": "Keith Gunn",
-      "role": "Head Coach",
-      "phone": "",
-      "email": "k.gunn@savannahunited.com"
-    },
-    "teamManagers": [],
-    "premierStaff": [
-      {
-        "name": "Carson Gray",
-        "role": "Coach",
-        "phone": "912-856-9442",
-        "email": "carsonzgray@gmail.com"
-      },
-      {
-        "name": "Mitchell Heath",
-        "role": "Coach",
-        "phone": "",
-        "email": "m.heath@savannahunited.com"
-      }
-    ],
-    "emergency": "911",
-    "coaches": [
-      {
-        "name": "Keith Gunn",
-        "role": "Head Coach",
-        "phone": "",
-        "email": "k.gunn@savannahunited.com"
-      },
-      {
-        "name": "Carson Gray",
-        "role": "Coach",
-        "phone": "912-856-9442",
-        "email": "carsonzgray@gmail.com"
-      },
-      {
-        "name": "Mitchell Heath",
-        "role": "Coach",
-        "phone": "",
-        "email": "m.heath@savannahunited.com"
-      }
-    ],
-    "tournamentDirector": {}
-  },
-  "venueRules": {},
-  "checklist": {
-    "player": [
-      "Both uniform kits",
-      "Cleats",
-      "Shin guards",
-      "Water bottle",
-      "Extra socks",
-      "Warm-up gear",
-      "Dry clothes",
-      "Recovery shoes",
-      "Medications"
-    ],
-    "weather": [
-      "Water (plenty)",
-      "Windproof layer",
-      "Warm base layer",
-      "Beanie or headband",
-      "Gloves",
-      "Extra socks (damp grass)",
-      "Rain shell",
-      "Hand warmers",
-      "Towel for wet gear"
-    ],
-    "parent": [
-      "Folding chairs",
-      "Shade/canopy",
-      "Umbrella",
-      "Cooler",
-      "Snacks",
-      "Portable charger",
-      "Wipes",
-      "Sibling activities"
-    ],
-    "emergency": [
-      "First-aid kit",
-      "Ice packs",
-      "Insurance info",
-      "Emergency contacts"
-    ]
-  },
-  "nearby": {},
-  "offline": {
-    "pdfGuideUrl": "",
-    "icsUrl": "",
-    "lastCached": ""
-  },
-  "teams": [
-    {
-      "slug": "u9-premier",
-      "name": "Savannah United 17/18B Premier",
-      "shortName": "SU 17/18B Premier",
-      "label": "U9 Premier",
-      "ageGroup": "09U",
-      "gender": "Boys",
-      "format": "7v7"
-    },
-    {
-      "slug": "u9-blue",
-      "name": "Savannah United 17/18B Blue",
-      "shortName": "SU 17/18B Blue",
-      "label": "U9 Blue",
-      "ageGroup": "09U",
-      "gender": "Boys",
-      "format": "7v7"
-    },
-    {
-      "slug": "u10-premier",
-      "name": "Savannah United 16/17B Premier",
-      "shortName": "SU 16/17B Premier",
-      "label": "U10 Premier",
-      "ageGroup": "10U",
-      "gender": "Boys",
-      "format": "7v7"
-    },
-    {
-      "slug": "u10-blue",
-      "name": "Savannah United 16/17B Blue",
-      "shortName": "SU 16/17B Blue",
-      "label": "U10 Blue",
-      "ageGroup": "10U",
-      "gender": "Boys",
-      "format": "7v7"
-    }
+  "build": "v1",
+  "updatesUpdated": "2026-12-08"
+ },
+ "team": {
+  "name": "Savannah United 17/18B Travel",
+  "shortName": "SU 17/18B",
+  "colors": [
+   "#0055A4",
+   "#ffffff"
   ],
-  "defaultTeam": "u9-premier"
+  "logo": ""
+ },
+ "venue": {
+  "name": "Venue TBD — Jekyll Island, GA",
+  "address": "Jekyll Island, GA (venue not yet announced)",
+  "assigned": false,
+  "city": "Jekyll Island, GA",
+  "coordinates": null,
+  "complexes": []
+ },
+ "games": [],
+ "scheduleStatus": "pending",
+ "scheduleExpected": "Checked 2026-11-13: United Soccer Alliance publishes a 'Jekyll Island Classic' for Oct 10-11 2026, not this January date; no 2027 Jan 30 festival page found. Details pending.",
+ "hotels": {
+  "stayToPlay": false,
+  "official": [],
+  "nonOfficial": [],
+  "portal": "",
+  "updatedAt": "",
+  "source": ""
+ },
+ "weather": {
+  "summary": "",
+  "details": "",
+  "days": [],
+  "forecastLink": "",
+  "source": "",
+  "updatedAt": ""
+ },
+ "rules": {
+  "keyRules": [],
+  "tiebreakers": [],
+  "tiebreakersPending": true,
+  "directorContact": "",
+  "bracketContact": ""
+ },
+ "updates": [
+  {
+   "title": "No host details published",
+   "description": "Checked United Soccer Alliance and Jacksonville FC on 2026-12-08: neither has posted a 2027 festival page for January 30. The guide stays structural until they do."
+  }
+ ],
+ "contacts": {
+  "manager": {
+   "name": "Rich Rouleau",
+   "role": "Parent Team Manager",
+   "phone": "",
+   "email": "rrouleau@mac.com"
+  },
+  "coach": {
+   "name": "Keith Gunn",
+   "role": "Head Coach",
+   "phone": "",
+   "email": "k.gunn@savannahunited.com"
+  },
+  "teamManagers": [],
+  "premierStaff": [
+   {
+    "name": "Carson Gray",
+    "role": "Coach",
+    "phone": "912-856-9442",
+    "email": "carsonzgray@gmail.com"
+   },
+   {
+    "name": "Mitchell Heath",
+    "role": "Coach",
+    "phone": "",
+    "email": "m.heath@savannahunited.com"
+   }
+  ],
+  "emergency": "911",
+  "coaches": [
+   {
+    "name": "Keith Gunn",
+    "role": "Head Coach",
+    "phone": "",
+    "email": "k.gunn@savannahunited.com"
+   },
+   {
+    "name": "Carson Gray",
+    "role": "Coach",
+    "phone": "912-856-9442",
+    "email": "carsonzgray@gmail.com"
+   },
+   {
+    "name": "Mitchell Heath",
+    "role": "Coach",
+    "phone": "",
+    "email": "m.heath@savannahunited.com"
+   }
+  ],
+  "tournamentDirector": {}
+ },
+ "venueRules": {},
+ "checklist": {
+  "player": [
+   "Both uniform kits",
+   "Cleats",
+   "Shin guards",
+   "Water bottle",
+   "Extra socks",
+   "Warm-up gear",
+   "Dry clothes",
+   "Recovery shoes",
+   "Medications"
+  ],
+  "weather": [
+   "Water (plenty)",
+   "Windproof layer",
+   "Warm base layer",
+   "Beanie or headband",
+   "Gloves",
+   "Extra socks (damp grass)",
+   "Rain shell",
+   "Hand warmers",
+   "Towel for wet gear"
+  ],
+  "parent": [
+   "Folding chairs",
+   "Shade/canopy",
+   "Umbrella",
+   "Cooler",
+   "Snacks",
+   "Portable charger",
+   "Wipes",
+   "Sibling activities"
+  ],
+  "emergency": [
+   "First-aid kit",
+   "Ice packs",
+   "Insurance info",
+   "Emergency contacts"
+  ]
+ },
+ "nearby": {},
+ "offline": {
+  "pdfGuideUrl": "",
+  "icsUrl": "",
+  "lastCached": ""
+ },
+ "teams": [
+  {
+   "slug": "u9-premier",
+   "name": "Savannah United 17/18B Premier",
+   "shortName": "SU 17/18B Premier",
+   "label": "U9 Premier",
+   "ageGroup": "09U",
+   "gender": "Boys",
+   "format": "7v7"
+  },
+  {
+   "slug": "u9-blue",
+   "name": "Savannah United 17/18B Blue",
+   "shortName": "SU 17/18B Blue",
+   "label": "U9 Blue",
+   "ageGroup": "09U",
+   "gender": "Boys",
+   "format": "7v7"
+  },
+  {
+   "slug": "u10-premier",
+   "name": "Savannah United 16/17B Premier",
+   "shortName": "SU 16/17B Premier",
+   "label": "U10 Premier",
+   "ageGroup": "10U",
+   "gender": "Boys",
+   "format": "7v7"
+  },
+  {
+   "slug": "u10-blue",
+   "name": "Savannah United 16/17B Blue",
+   "shortName": "SU 16/17B Blue",
+   "label": "U10 Blue",
+   "ageGroup": "10U",
+   "gender": "Boys",
+   "format": "7v7"
+  }
+ ],
+ "defaultTeam": "u9-premier"
 }

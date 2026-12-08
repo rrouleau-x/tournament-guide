@@ -1,200 +1,206 @@
 {
-  "sport": "soccer",
-  "sportConfig": {
-    "teamLabel": "Team",
-    "fieldLabel": "Field",
-    "matchLabel": "Game",
-    "uniformLabel": "Uniform",
-    "cleatsLabel": "Cleats"
+ "sport": "soccer",
+ "sportConfig": {
+  "teamLabel": "Team",
+  "fieldLabel": "Field",
+  "matchLabel": "Game",
+  "uniformLabel": "Uniform",
+  "cleatsLabel": "Cleats"
+ },
+ "tournament": {
+  "name": "1 Day Festival — BVBIA",
+  "shortName": "BVBIA Dublin",
+  "organizer": "BVBIA",
+  "dates": {
+   "start": "2027-05-08",
+   "end": "2027-05-08"
   },
-  "tournament": {
-    "name": "1 Day Festival — BVBIA",
-    "shortName": "BVBIA Dublin",
-    "organizer": "BVBIA",
-    "dates": {
-      "start": "2027-05-08",
-      "end": "2027-05-08"
-    },
-    "build": "v1"
-  },
-  "team": {
-    "name": "Savannah United 17/18B Travel",
-    "shortName": "SU 17/18B",
-    "colors": [
-      "#0055A4",
-      "#ffffff"
-    ],
-    "logo": ""
-  },
-  "venue": {
-    "name": "Venue TBD — Dublin, GA",
-    "address": "Dublin, GA (venue not yet announced)",
-    "assigned": false,
-    "city": "Dublin, GA",
-    "coordinates": null,
-    "complexes": []
-  },
-  "games": [],
-  "scheduleStatus": "pending",
-  "scheduleExpected": "Checked 2026-11-13: no published 2027 page found for a BVBIA festival in Dublin GA on this date. Details pending.",
-  "hotels": {
-    "stayToPlay": false,
-    "official": [],
-    "nonOfficial": [],
-    "portal": "",
-    "updatedAt": "",
-    "source": ""
-  },
-  "weather": {
-    "summary": "",
-    "details": "",
-    "days": [],
-    "forecastLink": "",
-    "source": "",
-    "updatedAt": ""
-  },
-  "rules": {
-    "keyRules": [],
-    "tiebreakers": [],
-    "tiebreakersPending": true,
-    "directorContact": "",
-    "bracketContact": ""
-  },
-  "updates": [],
-  "contacts": {
-    "manager": {
-      "name": "Rich Rouleau",
-      "role": "Parent Team Manager",
-      "phone": "",
-      "email": "rrouleau@mac.com"
-    },
-    "coach": {
-      "name": "Keith Gunn",
-      "role": "Head Coach",
-      "phone": "",
-      "email": "k.gunn@savannahunited.com"
-    },
-    "teamManagers": [],
-    "premierStaff": [
-      {
-        "name": "Carson Gray",
-        "role": "Coach",
-        "phone": "912-856-9442",
-        "email": "carsonzgray@gmail.com"
-      },
-      {
-        "name": "Mitchell Heath",
-        "role": "Coach",
-        "phone": "",
-        "email": "m.heath@savannahunited.com"
-      }
-    ],
-    "emergency": "911",
-    "coaches": [
-      {
-        "name": "Keith Gunn",
-        "role": "Head Coach",
-        "phone": "",
-        "email": "k.gunn@savannahunited.com"
-      },
-      {
-        "name": "Carson Gray",
-        "role": "Coach",
-        "phone": "912-856-9442",
-        "email": "carsonzgray@gmail.com"
-      },
-      {
-        "name": "Mitchell Heath",
-        "role": "Coach",
-        "phone": "",
-        "email": "m.heath@savannahunited.com"
-      }
-    ],
-    "tournamentDirector": {}
-  },
-  "venueRules": {},
-  "checklist": {
-    "player": [
-      "Both uniform kits",
-      "Cleats",
-      "Shin guards",
-      "Water bottle",
-      "Extra socks",
-      "Warm-up gear",
-      "Dry clothes",
-      "Recovery shoes",
-      "Medications"
-    ],
-    "weather": [
-      "Water (plenty)",
-      "Electrolytes",
-      "Sunscreen SPF 50+",
-      "Cooling towel",
-      "Hat or visor",
-      "Bug spray",
-      "Rain shell",
-      "Extra socks"
-    ],
-    "parent": [
-      "Folding chairs",
-      "Shade/canopy",
-      "Umbrella",
-      "Cooler",
-      "Snacks",
-      "Portable charger",
-      "Wipes",
-      "Sibling activities"
-    ],
-    "emergency": [
-      "First-aid kit",
-      "Ice packs",
-      "Insurance info",
-      "Emergency contacts"
-    ]
-  },
-  "nearby": {},
-  "offline": {
-    "pdfGuideUrl": "",
-    "icsUrl": "",
-    "lastCached": ""
-  },
-  "teams": [
-    {
-      "slug": "u9-premier",
-      "name": "Savannah United 17/18B Premier",
-      "shortName": "SU 17/18B Premier",
-      "label": "U9 Premier",
-      "ageGroup": "09U",
-      "gender": "Boys",
-      "format": "7v7"
-    },
-    {
-      "slug": "u9-blue",
-      "name": "Savannah United 17/18B Blue",
-      "shortName": "SU 17/18B Blue",
-      "label": "U9 Blue",
-      "ageGroup": "09U",
-      "gender": "Boys",
-      "format": "7v7"
-    },
-    {
-      "slug": "u10-premier",
-      "name": "Savannah United 16/17B Premier",
-      "shortName": "SU 16/17B Premier",
-      "label": "U10 Premier",
-      "ageGroup": "10U",
-      "gender": "Boys",
-      "format": "7v7"
-    },
-    {
-      "slug": "u10-blue",
-      "name": "Savannah United 16/17B Blue",
-      "shortName": "SU 16/17B Blue",
-      "label": "U10 Blue",
-      "ageGroup": "10U",
-      "gender": "Boys",
-      "format": "7v7"
-    }
+  "build": "v1",
+  "updatesUpdated": "2026-12-08"
+ },
+ "team": {
+  "name": "Savannah United 17/18B Travel",
+  "shortName": "SU 17/18B",
+  "colors": [
+   "#0055A4",
+   "#ffffff"
   ],
-  "defaultTeam": "u9-premier"
+  "logo": ""
+ },
+ "venue": {
+  "name": "Venue TBD — Dublin, GA",
+  "address": "Dublin, GA (venue not yet announced)",
+  "assigned": false,
+  "city": "Dublin, GA",
+  "coordinates": null,
+  "complexes": []
+ },
+ "games": [],
+ "scheduleStatus": "pending",
+ "scheduleExpected": "Checked 2026-11-13: no published 2027 page found for a BVBIA festival in Dublin GA on this date. Details pending.",
+ "hotels": {
+  "stayToPlay": false,
+  "official": [],
+  "nonOfficial": [],
+  "portal": "",
+  "updatedAt": "",
+  "source": ""
+ },
+ "weather": {
+  "summary": "",
+  "details": "",
+  "days": [],
+  "forecastLink": "",
+  "source": "",
+  "updatedAt": ""
+ },
+ "rules": {
+  "keyRules": [],
+  "tiebreakers": [],
+  "tiebreakersPending": true,
+  "directorContact": "",
+  "bracketContact": ""
+ },
+ "updates": [
+  {
+   "title": "Venue likely but unconfirmed",
+   "description": "BVB International Academy Dublin plays at Southern Pines Soccer Complex, 575 Southern Pines Rd, Dublin GA 31021 — but no May 8, 2027 festival page was published as of 2026-12-08."
+  }
+ ],
+ "contacts": {
+  "manager": {
+   "name": "Rich Rouleau",
+   "role": "Parent Team Manager",
+   "phone": "",
+   "email": "rrouleau@mac.com"
+  },
+  "coach": {
+   "name": "Keith Gunn",
+   "role": "Head Coach",
+   "phone": "",
+   "email": "k.gunn@savannahunited.com"
+  },
+  "teamManagers": [],
+  "premierStaff": [
+   {
+    "name": "Carson Gray",
+    "role": "Coach",
+    "phone": "912-856-9442",
+    "email": "carsonzgray@gmail.com"
+   },
+   {
+    "name": "Mitchell Heath",
+    "role": "Coach",
+    "phone": "",
+    "email": "m.heath@savannahunited.com"
+   }
+  ],
+  "emergency": "911",
+  "coaches": [
+   {
+    "name": "Keith Gunn",
+    "role": "Head Coach",
+    "phone": "",
+    "email": "k.gunn@savannahunited.com"
+   },
+   {
+    "name": "Carson Gray",
+    "role": "Coach",
+    "phone": "912-856-9442",
+    "email": "carsonzgray@gmail.com"
+   },
+   {
+    "name": "Mitchell Heath",
+    "role": "Coach",
+    "phone": "",
+    "email": "m.heath@savannahunited.com"
+   }
+  ],
+  "tournamentDirector": {}
+ },
+ "venueRules": {},
+ "checklist": {
+  "player": [
+   "Both uniform kits",
+   "Cleats",
+   "Shin guards",
+   "Water bottle",
+   "Extra socks",
+   "Warm-up gear",
+   "Dry clothes",
+   "Recovery shoes",
+   "Medications"
+  ],
+  "weather": [
+   "Water (plenty)",
+   "Electrolytes",
+   "Sunscreen SPF 50+",
+   "Cooling towel",
+   "Hat or visor",
+   "Bug spray",
+   "Rain shell",
+   "Extra socks"
+  ],
+  "parent": [
+   "Folding chairs",
+   "Shade/canopy",
+   "Umbrella",
+   "Cooler",
+   "Snacks",
+   "Portable charger",
+   "Wipes",
+   "Sibling activities"
+  ],
+  "emergency": [
+   "First-aid kit",
+   "Ice packs",
+   "Insurance info",
+   "Emergency contacts"
+  ]
+ },
+ "nearby": {},
+ "offline": {
+  "pdfGuideUrl": "",
+  "icsUrl": "",
+  "lastCached": ""
+ },
+ "teams": [
+  {
+   "slug": "u9-premier",
+   "name": "Savannah United 17/18B Premier",
+   "shortName": "SU 17/18B Premier",
+   "label": "U9 Premier",
+   "ageGroup": "09U",
+   "gender": "Boys",
+   "format": "7v7"
+  },
+  {
+   "slug": "u9-blue",
+   "name": "Savannah United 17/18B Blue",
+   "shortName": "SU 17/18B Blue",
+   "label": "U9 Blue",
+   "ageGroup": "09U",
+   "gender": "Boys",
+   "format": "7v7"
+  },
+  {
+   "slug": "u10-premier",
+   "name": "Savannah United 16/17B Premier",
+   "shortName": "SU 16/17B Premier",
+   "label": "U10 Premier",
+   "ageGroup": "10U",
+   "gender": "Boys",
+   "format": "7v7"
+  },
+  {
+   "slug": "u10-blue",
+   "name": "Savannah United 16/17B Blue",
+   "shortName": "SU 16/17B Blue",
+   "label": "U10 Blue",
+   "ageGroup": "10U",
+   "gender": "Boys",
+   "format": "7v7"
+  }
+ ],
+ "defaultTeam": "u9-premier"
 }

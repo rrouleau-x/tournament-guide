@@ -1,6 +1,6 @@
 {
   "defaultTournament": "sporting-jax-winter-invitational-2027",
-  "count": 8,
+  "count": 7,
   "tournaments": [
     {
       "slug": "sporting-jax-winter-invitational-2027",
@@ -60,8 +60,8 @@
     },
     {
       "slug": "fesa-florida-state-invitational-2027",
-      "name": "FESA Florida State Invitational (OPTIONAL)",
-      "short": "FESA Invitational",
+      "name": "Florida State Invitational (OPTIONAL)",
+      "short": "Florida State Invitational",
       "dates": {
         "start": "2027-04-03",
         "end": "2027-04-04"
@@ -81,20 +81,6 @@
         "end": "2027-04-10"
       },
       "city": "Macon, GA",
-      "status": "draft",
-      "teams": [
-        "SU 17/18B"
-      ]
-    },
-    {
-      "slug": "coast-fa-spring-classic-2027",
-      "name": "Conway Medical Center Coast Spring Classic",
-      "short": "Coast Spring Classic",
-      "dates": {
-        "start": "2027-04-24",
-        "end": "2027-04-25"
-      },
-      "city": "Myrtle Beach, SC",
       "status": "draft",
       "teams": [
         "SU 17/18B"

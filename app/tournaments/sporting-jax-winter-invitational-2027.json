@@ -1,251 +1,273 @@
 {
-  "sport": "soccer",
-  "sportConfig": {
-    "teamLabel": "Team",
-    "fieldLabel": "Field",
-    "matchLabel": "Game",
-    "uniformLabel": "Uniform",
-    "cleatsLabel": "Cleats"
+ "sport": "soccer",
+ "sportConfig": {
+  "teamLabel": "Team",
+  "fieldLabel": "Field",
+  "matchLabel": "Game",
+  "uniformLabel": "Uniform",
+  "cleatsLabel": "Cleats"
+ },
+ "tournament": {
+  "name": "Sporting Jax Winter Invitational",
+  "shortName": "Sporting Jax Winter",
+  "organizer": "Sporting Jax Soccer Academy",
+  "dates": {
+   "start": "2027-01-23",
+   "end": "2027-01-24"
   },
-  "tournament": {
-    "name": "Sporting Jax Winter Invitational",
-    "shortName": "Sporting Jax Winter",
-    "organizer": "Sporting Jax Soccer Academy",
-    "dates": {
-      "start": "2027-01-23",
-      "end": "2027-01-24"
-    },
-    "build": "v1"
-  },
-  "team": {
-    "name": "Savannah United 17/18B Travel",
-    "shortName": "SU 17/18B",
-    "colors": [
-      "#0055A4",
-      "#ffffff"
-    ],
-    "logo": ""
-  },
-  "venue": {
-    "name": "Venue TBD — Jacksonville / St Johns, FL",
-    "address": "Jacksonville / St Johns County, FL (fields not yet assigned)",
-    "assigned": true,
-    "city": "Jacksonville / St Johns County, FL",
-    "mapsUrl": "https://www.google.com/maps/?q=Jacksonville%20/%20St%20Johns%20County%2C%20FL",
-    "coordinates": null,
-    "complexes": []
-  },
-  "games": [],
-  "scheduleStatus": "pending",
-  "scheduleExpected": "Official: Sporting Jax Winter Invitational, Jan 23-24 2027, U9-U14 competitive, Jacksonville/St Johns County. Stay-to-play for teams travelling >90 mi. Schedule and standings published 'coming soon' on sportingjaxacademy.com/WinterInvitational.",
-  "hotels": {
-    "stayToPlay": false,
-    "official": [],
-    "nonOfficial": [],
-    "portal": "",
-    "updatedAt": "",
-    "source": ""
-  },
-  "weather": {
-    "summary": "",
-    "details": "",
-    "days": [],
-    "forecastLink": "",
-    "source": "",
-    "updatedAt": ""
-  },
-  "rules": {
-    "fullLink": "https://docs.google.com/document/d/e/2PACX-1vT6XxZhuaK1sKrRj5uSFNlsgHr6Vpqo7Iyz02sL6gOoKl_ZfPnFu7ym0mYgXjtpKvSytDpnDVx_vTs8/pub",
-    "keyRules": [
-      {
-        "label": "Game length",
-        "value": "25-minute halves, 5-minute half-time (U9/U10)"
-      },
-      {
-        "label": "Format",
-        "value": "7v7 · max roster 12 · up to 3 guest players"
-      },
-      {
-        "label": "Heading",
-        "value": "Not allowed U12 and younger — indirect free kick"
-      },
-      {
-        "label": "Offside",
-        "value": "One referee for U9/U10, obvious offside only; no build-out lines"
-      },
-      {
-        "label": "Substitutions",
-        "value": "Unlimited, at referee's discretion"
-      },
-      {
-        "label": "Mercy rule",
-        "value": "Match ends at 8-goal differential"
-      },
-      {
-        "label": "Water breaks",
-        "value": "Mandatory at mid-half when 85°F is expected"
-      },
-      {
-        "label": "Forfeits",
-        "value": "Not ready in 5 min = 4-0; be there 30 min early"
-      },
-      {
-        "label": "Championship tie",
-        "value": "Straight to penalty kicks"
-      },
-      {
-        "label": "Weather",
-        "value": "Stopped after half-time = final score; no guaranteed refunds"
-      }
-    ],
-    "tiebreakers": [
-      "Head-to-head result",
-      "Net goal differential, max 4 per game",
-      "Most goals scored, max 6 per game",
-      "Fewest goals allowed",
-      "Most shutouts",
-      "Penalty kicks per FIFA"
-    ],
-    "tiebreakersPending": false,
-    "directorContact": "",
-    "bracketContact": ""
-  },
-  "updates": [],
-  "contacts": {
-    "manager": {
-      "name": "Rich Rouleau",
-      "role": "Parent Team Manager",
-      "phone": "",
-      "email": "rrouleau@mac.com"
-    },
-    "coach": {
-      "name": "Keith Gunn",
-      "role": "Head Coach",
-      "phone": "",
-      "email": "k.gunn@savannahunited.com"
-    },
-    "teamManagers": [],
-    "premierStaff": [
-      {
-        "name": "Carson Gray",
-        "role": "Coach",
-        "phone": "912-856-9442",
-        "email": "carsonzgray@gmail.com"
-      },
-      {
-        "name": "Mitchell Heath",
-        "role": "Coach",
-        "phone": "",
-        "email": "m.heath@savannahunited.com"
-      }
-    ],
-    "emergency": "911",
-    "coaches": [
-      {
-        "name": "Keith Gunn",
-        "role": "Head Coach",
-        "phone": "",
-        "email": "k.gunn@savannahunited.com"
-      },
-      {
-        "name": "Carson Gray",
-        "role": "Coach",
-        "phone": "912-856-9442",
-        "email": "carsonzgray@gmail.com"
-      },
-      {
-        "name": "Mitchell Heath",
-        "role": "Coach",
-        "phone": "",
-        "email": "m.heath@savannahunited.com"
-      }
-    ],
-    "tournamentDirector": {}
-  },
-  "venueRules": {},
-  "checklist": {
-    "player": [
-      "Both uniform kits",
-      "Cleats",
-      "Shin guards",
-      "Water bottle",
-      "Extra socks",
-      "Warm-up gear",
-      "Dry clothes",
-      "Recovery shoes",
-      "Medications"
-    ],
-    "weather": [
-      "Water (plenty)",
-      "Warm layer for early kickoffs",
-      "Beanie or headband",
-      "Gloves",
-      "Warm-up jacket",
-      "Hand warmers",
-      "Lip balm",
-      "Rain shell",
-      "Plastic bags for wet gear"
-    ],
-    "parent": [
-      "Folding chairs",
-      "Shade/canopy",
-      "Umbrella",
-      "Cooler",
-      "Snacks",
-      "Portable charger",
-      "Wipes",
-      "Sibling activities"
-    ],
-    "emergency": [
-      "First-aid kit",
-      "Ice packs",
-      "Insurance info",
-      "Emergency contacts"
-    ]
-  },
-  "nearby": {},
-  "offline": {
-    "pdfGuideUrl": "",
-    "icsUrl": "",
-    "lastCached": ""
-  },
-  "teams": [
-    {
-      "slug": "u9-premier",
-      "name": "Savannah United 17/18B Premier",
-      "shortName": "SU 17/18B Premier",
-      "label": "U9 Premier",
-      "ageGroup": "09U",
-      "gender": "Boys",
-      "format": "7v7"
-    },
-    {
-      "slug": "u9-blue",
-      "name": "Savannah United 17/18B Blue",
-      "shortName": "SU 17/18B Blue",
-      "label": "U9 Blue",
-      "ageGroup": "09U",
-      "gender": "Boys",
-      "format": "7v7"
-    },
-    {
-      "slug": "u10-premier",
-      "name": "Savannah United 16/17B Premier",
-      "shortName": "SU 16/17B Premier",
-      "label": "U10 Premier",
-      "ageGroup": "10U",
-      "gender": "Boys",
-      "format": "7v7"
-    },
-    {
-      "slug": "u10-blue",
-      "name": "Savannah United 16/17B Blue",
-      "shortName": "SU 16/17B Blue",
-      "label": "U10 Blue",
-      "ageGroup": "10U",
-      "gender": "Boys",
-      "format": "7v7"
-    }
+  "build": "v1",
+  "updatesUpdated": "2026-12-08",
+  "entryFee": {
+   "note": "U8-U10 $800 + $20 GotSport fee ($820 total)",
+   "u9": "$820"
+  }
+ },
+ "team": {
+  "name": "Savannah United 17/18B Travel",
+  "shortName": "SU 17/18B",
+  "colors": [
+   "#0055A4",
+   "#ffffff"
   ],
-  "defaultTeam": "u9-premier"
+  "logo": ""
+ },
+ "venue": {
+  "name": "Venue TBD — Jacksonville / St Johns, FL",
+  "address": "Jacksonville / St Johns County, FL (fields not yet assigned)",
+  "assigned": true,
+  "city": "Jacksonville / St Johns County, FL",
+  "mapsUrl": "https://www.google.com/maps/?q=Jacksonville%20/%20St%20Johns%20County%2C%20FL",
+  "coordinates": null,
+  "complexes": []
+ },
+ "games": [],
+ "scheduleStatus": "pending",
+ "scheduleExpected": "Verified 2026-12-08: Jan 23-24, 2027, competitive U8-U14, Jacksonville / St Johns County FL. Brackets ARE published (GotSport event 59152, 153 teams accepted; Male U9 has 15 teams including both Savannah United 17/18B Premier and 17/18B Blue). Game schedule and standings still read \"coming soon\" on sportingjaxacademy.com/WinterInvitational, and specific fields are not yet assigned. Application deadline January 10, 2027. U8-U10 fee $800 + $20 GotSport fee. Stay-to-play over 90 miles.",
+ "hotels": {
+  "stayToPlay": true,
+  "official": [],
+  "nonOfficial": [],
+  "portal": "https://system.gotsport.com/stores/94W343796",
+  "updatedAt": "2026-12-08",
+  "source": "Official event page — stay-to-play for teams travelling 90+ miles"
+ },
+ "weather": {
+  "summary": "",
+  "details": "",
+  "days": [],
+  "forecastLink": "",
+  "source": "",
+  "updatedAt": ""
+ },
+ "rules": {
+  "fullLink": "https://docs.google.com/document/d/e/2PACX-1vT6XxZhuaK1sKrRj5uSFNlsgHr6Vpqo7Iyz02sL6gOoKl_ZfPnFu7ym0mYgXjtpKvSytDpnDVx_vTs8/pub",
+  "keyRules": [
+   {
+    "label": "Game length",
+    "value": "25-minute halves, 5-minute half-time (U9/U10)"
+   },
+   {
+    "label": "Format",
+    "value": "7v7 · max roster 12 · up to 3 guest players"
+   },
+   {
+    "label": "Heading",
+    "value": "Not allowed U12 and younger — indirect free kick"
+   },
+   {
+    "label": "Offside",
+    "value": "One referee for U9/U10, obvious offside only; no build-out lines"
+   },
+   {
+    "label": "Substitutions",
+    "value": "Unlimited, at referee's discretion"
+   },
+   {
+    "label": "Mercy rule",
+    "value": "Match ends at 8-goal differential"
+   },
+   {
+    "label": "Water breaks",
+    "value": "Mandatory at mid-half when 85°F is expected"
+   },
+   {
+    "label": "Forfeits",
+    "value": "Not ready in 5 min = 4-0; be there 30 min early"
+   },
+   {
+    "label": "Championship tie",
+    "value": "Straight to penalty kicks"
+   },
+   {
+    "label": "Weather",
+    "value": "Stopped after half-time = final score; no guaranteed refunds"
+   }
+  ],
+  "tiebreakers": [
+   "Head-to-head result",
+   "Net goal differential, max 4 per game",
+   "Most goals scored, max 6 per game",
+   "Fewest goals allowed",
+   "Most shutouts",
+   "Penalty kicks per FIFA"
+  ],
+  "tiebreakersPending": false,
+  "directorContact": "",
+  "bracketContact": ""
+ },
+ "updates": [
+  {
+   "title": "Brackets are live — Savannah United accepted",
+   "description": "Male U9 has 15 teams. Savannah United 17/18B Premier and 17/18B Blue are both on the accepted list. 153 teams accepted across the event (GotSport 59152)."
+  },
+  {
+   "title": "Entry fee and deadline confirmed",
+   "description": "U8-U10 teams: $800 plus a $20 GotSport registration fee. Application deadline is January 10, 2027."
+  },
+  {
+   "title": "Schedule not published yet",
+   "description": "Sporting Jax still shows \"coming soon\" for schedule and standings, and fields are not assigned. U8-U12 play somewhere in Jacksonville / St Johns County — the field map will be posted before kickoff."
+  },
+  {
+   "title": "Stay-to-play confirmed",
+   "description": "Teams travelling more than 90 miles must book through the tournament hotel blocks (GotSport store 94W343796)."
+  }
+ ],
+ "contacts": {
+  "manager": {
+   "name": "Rich Rouleau",
+   "role": "Parent Team Manager",
+   "phone": "",
+   "email": "rrouleau@mac.com"
+  },
+  "coach": {
+   "name": "Keith Gunn",
+   "role": "Head Coach",
+   "phone": "",
+   "email": "k.gunn@savannahunited.com"
+  },
+  "teamManagers": [],
+  "premierStaff": [
+   {
+    "name": "Carson Gray",
+    "role": "Coach",
+    "phone": "912-856-9442",
+    "email": "carsonzgray@gmail.com"
+   },
+   {
+    "name": "Mitchell Heath",
+    "role": "Coach",
+    "phone": "",
+    "email": "m.heath@savannahunited.com"
+   }
+  ],
+  "emergency": "911",
+  "coaches": [
+   {
+    "name": "Keith Gunn",
+    "role": "Head Coach",
+    "phone": "",
+    "email": "k.gunn@savannahunited.com"
+   },
+   {
+    "name": "Carson Gray",
+    "role": "Coach",
+    "phone": "912-856-9442",
+    "email": "carsonzgray@gmail.com"
+   },
+   {
+    "name": "Mitchell Heath",
+    "role": "Coach",
+    "phone": "",
+    "email": "m.heath@savannahunited.com"
+   }
+  ],
+  "tournamentDirector": {}
+ },
+ "venueRules": {},
+ "checklist": {
+  "player": [
+   "Both uniform kits",
+   "Cleats",
+   "Shin guards",
+   "Water bottle",
+   "Extra socks",
+   "Warm-up gear",
+   "Dry clothes",
+   "Recovery shoes",
+   "Medications"
+  ],
+  "weather": [
+   "Water (plenty)",
+   "Warm layer for early kickoffs",
+   "Beanie or headband",
+   "Gloves",
+   "Warm-up jacket",
+   "Hand warmers",
+   "Lip balm",
+   "Rain shell",
+   "Plastic bags for wet gear"
+  ],
+  "parent": [
+   "Folding chairs",
+   "Shade/canopy",
+   "Umbrella",
+   "Cooler",
+   "Snacks",
+   "Portable charger",
+   "Wipes",
+   "Sibling activities"
+  ],
+  "emergency": [
+   "First-aid kit",
+   "Ice packs",
+   "Insurance info",
+   "Emergency contacts"
+  ]
+ },
+ "nearby": {},
+ "offline": {
+  "pdfGuideUrl": "",
+  "icsUrl": "",
+  "lastCached": ""
+ },
+ "teams": [
+  {
+   "slug": "u9-premier",
+   "name": "Savannah United 17/18B Premier",
+   "shortName": "SU 17/18B Premier",
+   "label": "U9 Premier",
+   "ageGroup": "09U",
+   "gender": "Boys",
+   "format": "7v7"
+  },
+  {
+   "slug": "u9-blue",
+   "name": "Savannah United 17/18B Blue",
+   "shortName": "SU 17/18B Blue",
+   "label": "U9 Blue",
+   "ageGroup": "09U",
+   "gender": "Boys",
+   "format": "7v7"
+  },
+  {
+   "slug": "u10-premier",
+   "name": "Savannah United 16/17B Premier",
+   "shortName": "SU 16/17B Premier",
+   "label": "U10 Premier",
+   "ageGroup": "10U",
+   "gender": "Boys",
+   "format": "7v7"
+  },
+  {
+   "slug": "u10-blue",
+   "name": "Savannah United 16/17B Blue",
+   "shortName": "SU 16/17B Blue",
+   "label": "U10 Blue",
+   "ageGroup": "10U",
+   "gender": "Boys",
+   "format": "7v7"
+  }
+ ],
+ "defaultTeam": "u9-premier"
 }
