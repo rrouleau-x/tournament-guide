@@ -47,41 +47,52 @@
   "stayToPlay": true,
   "official": [
    {
+    "name": "Tru by Hilton Jacksonville South Mandarin",
+    "chain": "Tru by Hilton",
+    "rate": "",
+    "drive": "2.7 mi",
+    "bestValue": true,
+    "amenities": [
+     "Closest to Chuck Rogers Park",
+     "Breakfast included"
+    ]
+   },
+   {
     "name": "Hampton Inn & Suites Jacksonville South/Bartram Park",
     "chain": "Hampton Inn",
     "rate": "",
-    "drive": "4.6 mi",
-    "bestValue": true,
+    "drive": "6.5 mi",
+    "bestValue": false,
     "amenities": [
-     "Closest to play area",
-     "Free breakfast"
+     "Free breakfast",
+     "Free parking"
     ]
    },
    {
     "name": "Residence Inn by Marriott Jacksonville South/Bartram",
     "chain": "Residence Inn",
     "rate": "",
-    "drive": "4.6 mi",
+    "drive": "6.5 mi",
     "bestValue": false,
     "amenities": [
      "Suites with kitchen"
     ]
    },
    {
-    "name": "Tru by Hilton Jacksonville South Mandarin",
-    "chain": "Tru by Hilton",
+    "name": "Hampton Inn & Suites Jacksonville/Orange Park",
+    "chain": "Hampton Inn",
     "rate": "",
-    "drive": "7.8 mi",
+    "drive": "7.0 mi",
     "bestValue": false,
     "amenities": [
-     "Breakfast included"
+     "Free breakfast"
     ]
    },
    {
     "name": "Comfort Suites Baymeadows near Butler Blvd",
     "chain": "Comfort Suites",
     "rate": "",
-    "drive": "9.6 mi",
+    "drive": "8.1 mi",
     "bestValue": false,
     "amenities": [
      "Suites"
@@ -91,7 +102,7 @@
     "name": "Embassy Suites by Hilton Jacksonville Baymeadows",
     "chain": "Embassy Suites",
     "rate": "",
-    "drive": "9.7 mi",
+    "drive": "8.1 mi",
     "bestValue": false,
     "amenities": [
      "Two-room suites",
@@ -99,8 +110,8 @@
     ]
    },
    {
-    "name": "Hilton Garden Inn Jacksonville Orange Park",
-    "chain": "Hilton Garden Inn",
+    "name": "Delta Hotels by Marriott Jacksonville Deerwood",
+    "chain": "Delta",
     "rate": "",
     "drive": "10.5 mi",
     "bestValue": false,
@@ -112,7 +123,7 @@
     "name": "Hampton Inn & Suites Jacksonville Deerwood Park",
     "chain": "Hampton Inn",
     "rate": "$165/night Queen/Queen",
-    "drive": "13.0 mi",
+    "drive": "13.2 mi",
     "bestValue": false,
     "amenities": [
      "Free breakfast",
@@ -124,7 +135,7 @@
   "nonOfficial": [],
   "portal": "https://system.gotsport.com/stores/94W343796",
   "updatedAt": "2026-12-08",
-  "source": "Sporting Jax stay-to-play store: 33 approved hotels, rates quoted for Jan 22-24, 2027 (Friday and Saturday nights). Two-bed queen/queen rooms across the block run roughly $129-$225 per night; confirm the room type on the portal. Cancellations must be made 7 days before check-in; within 7 days a $25 penalty applies, and within 72 hours one night's rate plus taxes. Team blocks hold rooms on a card until the rooming-list deadline."
+  "source": "Driving distances measured to Chuck Rogers Park (11950 San Jose Blvd) on 2026-12-08 — not the store's own distance figure, which is measured from a different point and misleads: it lists Tru Mandarin at 7.8 mi when the real drive to Chuck Rogers is 2.7 mi. 33 approved hotels; two-bed queen/queen rooms run roughly $129-$225 per night for Jan 22-24, 2027. Cancel 7+ days before check-in; $25 inside 7 days; one night's rate inside 72 hours."
  },
  "weather": {
   "summary": "",
@@ -218,7 +229,7 @@
  "updates": [
   {
    "title": "Hotel block is live — 33 approved hotels",
-   "description": "Book through the tournament store: https://system.gotsport.com/stores/94W343796 (33 approved hotels, rates quoted for Jan 22-24, 2027 — Friday and Saturday nights). Nearest block hotels are about 4.6 mi from the play area: Hampton Inn & Suites Jacksonville South/Bartram Park and Residence Inn Jacksonville South/Bartram. Ask for a queen/queen room. Cancel 7+ days before check-in to avoid the $25 fee; inside 72 hours you also lose one night's rate."
+   "description": "Book through the tournament store: https://system.gotsport.com/stores/94W343796 (33 approved hotels, rates quoted for Jan 22-24, 2027). Closest to Chuck Rogers Park is Tru by Hilton Jacksonville South Mandarin — 2.7 mi, 8 minutes down San Jose Blvd — then Hampton Inn & Suites South/Bartram Park and Residence Inn South/Bartram at about 6.5 mi. Do not rank by the store's own distance column: it is measured from a different point and shows Tru as 7.8 mi."
   },
   {
    "title": "Field and hotel map published",
